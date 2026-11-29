@@ -2102,3 +2102,4 @@ run_started_utc,run_completed_utc,completed,heartbeat_state,connector_available,
 2026-11-28T04:46:03Z,2026-11-28T04:46:05Z,Yes,data_fetch_failed,Yes,No,No,No,0,0,0,0,0,,Yes,Yes,"[""binance connector initialized but no regime data was fetched""]"
 2026-11-28T13:40:46Z,2026-11-28T13:40:48Z,Yes,data_fetch_failed,Yes,No,No,No,0,0,0,0,0,,Yes,Yes,"[""binance connector initialized but no regime data was fetched""]"
 2026-11-28T21:24:26Z,2026-11-28T21:24:28Z,Yes,data_fetch_failed,Yes,No,No,No,0,0,0,0,0,,Yes,Yes,"[""binance connector initialized but no regime data was fetched""]"
+2026-11-29T02:33:01Z,2026-11-29T02:33:03Z,Yes,data_fetch_failed,Yes,No,No,No,0,0,0,0,0,,Yes,Yes,"[""binance connector initialized but no regime data was fetched""]"
